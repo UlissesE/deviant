@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: deviant
+  datasource:
+    url: jdbc:postgresql://localhost:5432/deviant
+    username: deviant
+    password: deviant
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+logging:
+  level:
+    org.hibernate.SQL: debug
